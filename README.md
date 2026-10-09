@@ -1,24 +1,20 @@
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Libre+Caslon+Condensed&letterSpacing=30%25&duration=7000&pause=1500&color=36BCF769&center=true&vCenter=true&width=600&height=63&lines=by+design%2C+he's+traumatised;doctor%2C+doctor%2C+please+tell+me+that+it's+physical%2C;it's+such+a+shame+to+suffer+through+it+all+alone.;doctor%2C+doctor%2C+please+tell+me+that+it's+physical%E2%80%94;it's+such+a+shame+that+no+one+believes+that+it's+real!)](https://git.io/typing-svg)
 
-<img src="https://i.postimg.cc/Yq1ymwzY/divider.gif">
-・・・・・・・・・・・・・・・・・・
-‎ ‎ ‎ ‎ ‎ ‎ 
-
-‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ${\color{#2eabd1}every ‎‎ ‎ little}$‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎  ‎ $$\mathsf{i}$$‎  ‎ ‎ ‎ ‎ $\color{#89e3e8}\mathsf{\text{do}}$‎ ‎ ‎  ‎   ． ．
-
-### <img src="https://shields.io/badge/WDC WINS‎ -‎ ‎–1‎ ‎ -27abb0">‎‎ ‎ ‎ ‎  ‎ ‎‎  ‎ $$\mathsf{THING}$$‎ ‎ ‎ ‎ ‎ ‎ 
-
-### <img src="https://i.postimg.cc/RCWQ70P1/catrus2.png" width="208" img align="left"><img src="https://i.postimg.cc/MGqrqrkp/Lyricswaw.png" width="240" img align="left">
-<img src="https://i.postimg.cc/xjNvcy3C/greyes.jpg" width="200" align="right">
-
+<img src="https://i.postimg.cc/NG3mGhNC/63divider.jpg" width="563">
+</sub><sub>" you've almost got to laugh‎ , <sub></sub>
+‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎  ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎  </sub><sub> i'm beyond disappointment. "<sub></sub>
+</br>
+</sub><sub>" ... but just keep on fighting, just keep on trying to go. "<sub></sub>
 
 <br></br>
+
 
 
 <br></br>
 ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ 
 ‎ ‎ ‎ ‎ ‎ 
 
-
+‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ THE [max](https://github.com/verstaqqen) verstappen !
 
 
 [<img src="https://i.postimg.cc/J01Fx6qP/Carrdgraohic.png" width="90" />](https://regenmeister.carrd.co/#)
@@ -29,19 +25,8 @@
 <br></br>
 
 
-
-‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎ ‎ ‎ ‎ ‎ ‎ ‎<img src="https://i.postimg.cc/ZKW22ZwS/catrus.png" width= "163" align="right">
-‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎just let me fucking drive!
-<br></br>
-hi [max](https://github.com/verstaqqen) and [kimi](https://github.com/ibwuprofen) ^_^
-& ‎ [mika](https://github.com/loosenbuttons)!
-
 <br></br>
 
+[@pt-fashion](https://github.com/pt-fashion)'s patrick jane , [@FOLKTOWN](https://github.com/FOLKTOWN) + [@pt-hall-of-media](https://github.com/pt-hall-of-media)'s george
 
-<br></br>
-
-[@pt-fashion](https://github.com/pt-fashion)'s patrick jane , [@FOLKTOWN](https://github.com/FOLKTOWN) + [@pt-hall-of-media](https://github.com/pt-hall-of-media)'s george russell .
-
-<br></br>
-all art cr 2 **@dudosincka** on twt.
+russell .
